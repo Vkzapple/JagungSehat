@@ -1,0 +1,9 @@
+# Android
+.gradle/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+build/
