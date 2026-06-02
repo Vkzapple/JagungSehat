@@ -1,0 +1,37 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Models
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# Environment
+.env
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dataset
+ml/dataset/
+ml/data/
+
+# Trained Models
+ml/saved_model/
+
+# TensorFlow
+*.h5
+*.keras
+*.pb
+
+# SavedModel variables
+variables/
